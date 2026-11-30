@@ -35,7 +35,8 @@ chmod +x QuickRsync-x86_64.AppImage
 Нужны Docker и [appimagetool](https://github.com/AppImage/appimagetool/releases) для вашей архитектуры (`x86_64` или `aarch64`). Сделайте `appimagetool` исполняемым и укажите путь к нему:
 
 ```bash
-APPIMAGETOOL=/путь/к/appimagetool ./build-appimage.sh
+chmod +x "/путь/к/appimagetool"
+APPIMAGETOOL="/путь/к/appimagetool" ./build-appimage.sh
 ```
 
 Готовый файл появится в `dist/`.
