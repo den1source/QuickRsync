@@ -1,0 +1,46 @@
+# Python: compiled files, virtual environments and tool caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+node_modules/
+
+# PyInstaller, AppImage staging and other distribution formats.
+build/
+AppDir/
+*.AppDir/
+squashfs-root/
+.appimage-build.*/
+/quickrsync.spec
+*.AppImage
+*.deb
+*.rpm
+*.tar.gz
+*.tgz
+*.snap
+*.flatpak
+*.flatpakref
+*.exe
+/dist/*
+!/dist/QuickRsync-*.AppImage
+
+# Logs, temporary files and OS/editor artifacts.
+*.log
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

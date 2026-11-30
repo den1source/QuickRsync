@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+
+rsync_dir="$(dirname -- "$0")/../lib/quickrsync-rsync"
+export LD_LIBRARY_PATH="$rsync_dir${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$rsync_dir/rsync" "$@"

@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=QuickRsync
+GenericName=Синхронизация папок
+Comment=Синхронизация содержимого папок через rsync
+# install-desktop.sh подставляет абсолютный путь к установленному бинарнику.
+Exec=quickrsync
+TryExec=quickrsync
+Icon=quickrsync
+Terminal=false
+Categories=Utility;FileTools;
+Keywords=rsync;sync;backup;folder;папки;синхронизация;
+StartupNotify=true
+StartupWMClass=quickrsync
