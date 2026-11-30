@@ -5,7 +5,7 @@ set -euo pipefail
 ROOT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 source_bin="${1:-$ROOT_DIR/dist/quickrsync}"
 if [[ ! -f "$source_bin" || ! -x "$source_bin" ]]; then
-    printf 'Исполняемый файл не найден: %s\nСначала выполните ./build.sh.\n' "$source_bin" >&2
+    printf 'Файл не найден или не исполняемый: %s\nСоберите dist/quickrsync или передайте путь к исполняемому AppImage.\n' "$source_bin" >&2
     exit 1
 fi
 
