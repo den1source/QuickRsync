@@ -50,3 +50,28 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m quickrsync
 ```
+
+### Сборка бинарника без Docker
+
+В том же виртуальном окружении выполните из каталога проекта:
+
+```bash
+.venv/bin/python -m pip install 'pyinstaller>=6.6,<7'
+.venv/bin/python -m PyInstaller --onefile --windowed --name quickrsync \
+  --add-data "quickrsync/assets:quickrsync/assets" \
+  --hidden-import PySide6.QtSvg main.py
+./dist/quickrsync
+```
+
+Получится обычный Linux-бинарник, которому нужен системный `rsync`. Для переносимой сборки используйте AppImage.
+
+## Добавление в меню приложений
+
+Из каталога проекта выполните одну из команд:
+
+```bash
+./install-desktop.sh                                  # для dist/quickrsync
+./install-desktop.sh ./dist/QuickRsync-x86_64.AppImage  # для AppImage
+```
+
+Скрипт установит пользовательскую копию приложения, ярлык и значок без `sudo`. Чтобы удалить их, выполните `./uninstall-desktop.sh`. Настройки и исходная сборка сохранятся.
